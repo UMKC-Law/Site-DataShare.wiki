@@ -1,0 +1,1 @@
+1.sec={The_City} represents that it maintains the operating system that allows the User to access specific data sets. {Source = NYC DoT Agreement}
