@@ -1,8 +1,11 @@
 CommonAccord Template Markup:   1.sec=  
 
 Clause ID = 001
+
 Clause Name = City Operates Sensor Network
+
 Clause URL = 
+
 Source = NYC DoT Agreement
 
 {The_City} represents that it maintains the operating system that allows the User to access specific data sets. 
